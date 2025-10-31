@@ -29,7 +29,7 @@ public class Order {
         //Проверка длин массивов
         if (basket.length != order.basket.length) {
             return false;
-        } else { //Поэлементное сравнение массивов
+        } else {
             for (int element = 0; element < basket.length; element++) {
                 if (Objects.equals(basket[element], order.basket[element]) == false) {
                     sravn = false;
