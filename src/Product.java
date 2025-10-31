@@ -34,6 +34,7 @@ public class Product {
         return "Товар [ артикул: " + id + ", название: " + name + ", цена: " + price + ", категория: " + category + ".]";
     }
 
+    // сравнение
     @Override
     public boolean equals(Object o) {
         if (this == o) {

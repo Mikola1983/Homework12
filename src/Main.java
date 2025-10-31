@@ -21,7 +21,6 @@ public class Main {
         // Сравнение товаров
         System.out.println("Сравнение товаров 1 и 4: " + smartApp.equals(smartSam));
         System.out.println("Сравнение товаров 1 и 5: " + smartSam.equals(smartSams));
-        // Заполнение корзины покупателя
         Product[] products = {smartApp, smartNoc, smartTV};
         Product[] productsCopy = {smartApp, smartNoc, smartTV};
         Product[] productsNew = {smartSams, smartApp};
